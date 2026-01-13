@@ -1,0 +1,84 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgb(141, 140, 140);
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+#search {
+  width: 500px;
+  display: block;
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  margin: 20px auto;
+  border-radius: 7px;
+  outline: none;
+  font-weight: 600;
+  color: rgb(44, 44, 44);
+}
+
+#loader {
+  text-align: center;
+  margin-bottom: 20px;
+  color: red;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 15px;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 7px;
+  padding: 20px;
+  max-width: 400px;
+  width: 100%;
+  position: relative;
+  text-align: center;
+}
+
+#closeModal {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  font-size: 22px;
+  background: none;
+  border: none;
+}
+
+.modal-content img,
+.card img {
+  width: 150px;
+}
+
+.hidden {
+  display: none;
+}
+
+.card {
+  background-color: white;
+  border-radius: 7px;
+  padding: 10px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
